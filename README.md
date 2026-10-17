@@ -10,7 +10,7 @@ Aqui você confere todos os meus projetos e arquivos de estudos.
 - São Paulo, SP - Brasil <br>
 - 🎓 Graduado em Análise de Desenvolvimento de Sistemas<br>
 - 🎓 Pós-graduando em Cloud & Ai Devops<br>
-- 💻 Atualmente trabalhando como desenvolvedor Python pleno na V.tal rede neutra de telecomunicações.<br>
+- 💻 Atualmente trabalhando como desenvolvedor Python na V.tal rede neutra de telecomunicações.<br>
 <br> 
 
 <hr>
