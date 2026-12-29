@@ -1,111 +1,54 @@
-## GITHUB DE LUCAS OLIVEIRA
-Desenvolvedor Python e estudante de tecnologia.<br>
-Aqui você confere todos os meus projetos e arquivos de estudos.
-<br>
-<hr>
+# Olá, eu sou o Lucas Oliveira 👋
 
-### SOBRE MIM:
+**Desenvolvedor Backend Python | Automação de Processos & Integração SAP (API/OData & RPA) | GCP & IA Aplicada**
 
-- 29 anos<br>
-- São Paulo, SP - Brasil <br>
-- 🎓 Graduado em Análise de Desenvolvimento de Sistemas<br>
-- 🎓 Pós-graduando em Cloud & Ai Devops<br>
-- 💻 Atualmente trabalhando como desenvolvedor Python na V.tal rede neutra de telecomunicações.<br>
-<br> 
+Atuo em **Finance Transformation (CoE Finance)** na **V.tal**, construindo integrações corporativas, APIs escaláveis, pipelines de dados e automações ponta a ponta para processos financeiros críticos (Contas a Pagar, Contas a Receber, Tesouraria e Contabilidade).
 
-<hr>
+Sou formado em **Análise e Desenvolvimento de Sistemas (UNICID)** e pós-graduando em **Cloud & AI DevOps (Impacta Tecnologia)**, com passagens anteriores por **Tec2Cloud**, **Ongame** e **PicPay (BU de Investimentos)**.
 
-### REPOSITÓRIOS EM DESTAQUES:
+---
 
-<!-- REPO-POST-LIST:START -->
-#### Testes de código em processos seletivos
+### Principais Frentes e Impacto em Produção
 
-- [Nava (Santander) - RPA Challenge](https://github.com/lucas-ioliveira/nava_rpa_challenge/)
-- [Corpsystem - Django Rest Framework/ Vue 3](https://github.com/lucas-ioliveira/corpsystem_test)
-- [Minehr - Django Rest Framework](https://github.com/lucas-ioliveira/minehr_test)
-- [OnGame - Framework Django](https://github.com/lucas-ioliveira/project_tec_blog)
+> *Nota: grande parte das soluções corporativas abaixo vive em repositórios privados das empresas onde atuei.*
 
-#### Projeto em Python com framework Django
+- **Integração ERP SAP (API/OData e Transações):** desenvolvimento de integrações com **SAP ECC, S/4HANA e SAP BTP** via APIs REST/OData e automação de transações (**MIRO**, **FBL5N**, pedidos, pré-editadas e conferência automática de anexos).
+- **Performance em Integração Bancária:** otimização da consulta diária de débito automático (~2.750 unidades), reduzindo a execução de **~5 horas (1x/dia) para menos de 2 minutos (3x/dia)**.
+- **Confiabilidade e Guardrails:** criação de robô de revalidação noturna no SAP (janela de 90 dias) que reconferiu **8.713 faturas pagas em uma execução**, identificando estornos bancários automaticamente e escalando casos sem evidência para revisão humana.
+- **Engenharia de Dados e Alto Volume:** pipelines ETL/ELT em Python com carga no **Google BigQuery** (incluindo extração multiempresa de Contas a Receber e cargas mensais de PDD com **~20 milhões de registros**) e rotinas diárias de **NF-e/NFS-e** e auditoria interna.
+- **IA Aplicada e Produtividade:** soluções em produção com **LLMs e Document AI** (leitura paralela de faturas e chatbot corporativo) e uso diário de agentes de engenharia como **Claude Code, Gemini CLI e Antigravity**.
 
-- [Gunfight](https://github.com/lucas-ioliveira/gameplay-fps)
-- [TaskFlow](https://github.com/lucas-ioliveira/task_flow)
-- [My Finance](https://github.com/lucas-ioliveira/my-finance/tree/main)
-- [Healing](https://github.com/lucas-ioliveira/pystack_week_10)
+---
 
-#### Projeto back-end em Python com Django Rest framework
-  
-- [Park Easy](https://github.com/lucas-ioliveira/park_easy)
+### Stack Técnica
 
+| Área | Tecnologias |
+|---|---|
+| **Backend & APIs** | Python, Django, Django REST Framework, FastAPI, REST APIs, OData, GraphQL, Webhooks, SQLAlchemy, Pydantic |
+| **ERP & Automação (RPA)** | SAP ECC, SAP S/4HANA, SAP BTP, SAP GUI Scripting, Playwright, Selenium, PyAutoGUI, Pipefy, SharePoint |
+| **Orquestração & Dados** | Celery, Google Cloud Pub/Sub, Cloud Tasks, Apache Airflow, BigQuery, PostgreSQL, MySQL, SQL Server, MongoDB |
+| **Cloud, DevOps & IA** | GCP (Cloud Run, BigQuery, Document AI), Microsoft Azure, Azure DevOps, Docker, CI/CD, Git, Linux, Kibana, LLMs, Claude Code, Gemini CLI, Antigravity |
 
-#### Projetos back-end em Python com o framework FastAPI
+---
 
-- [API - Sistema de pedidos de delivery](https://github.com/lucas-ioliveira/ordering_system)
+### Projetos Públicos em Destaque
 
-#### Projetos em Python 
+**Finanças, Backend & APIs**
+- [**my-finance**](https://github.com/lucas-ioliveira/my-finance): Dashboard de gerenciamento financeiro em Python/Django 5, MinIO S3 e Docker.
+- [**ordering_system**](https://github.com/lucas-ioliveira/ordering_system): API assíncrona de pedidos em FastAPI e Docker.
+- [**park_easy**](https://github.com/lucas-ioliveira/park_easy): Sistema backend de gestão de estacionamento com Django REST Framework e Docker.
+- [**task_flow**](https://github.com/lucas-ioliveira/task_flow): Aplicação web para gestão de fluxo de tarefas em Django 5.2 com testes automatizados e Docker.
 
-- [Automação de tarefa ](https://github.com/lucas-ioliveira/automation_windows)
+**IA Aplicada & Automação**
+- [**gameplay-fps (Gunfight Lab)**](https://github.com/lucas-ioliveira/gameplay-fps): Plataforma Django 5.2 com MinIO S3, FFmpeg e motor de análise por IA (Gemini API / Ollama).
+- [**nava_rpa_challenge**](https://github.com/lucas-ioliveira/nava_rpa_challenge): Automação RPA em Python para leitura de planilhas e preenchimento automatizado de formulários.
+- [**auto_hiring**](https://github.com/lucas-ioliveira/auto_hiring): Sistema web em desenvolvimento para automação do ciclo de busca de vagas.
+- [**task_flow_telegram_bot**](https://github.com/lucas-ioliveira/task_flow_telegram_bot): Bot no Telegram integrado ao sistema de gestão de tarefas para automação de rotinas.
 
-#### Projetos front-end em Html 5 e Css 3
+---
 
-- [StarFlix](https://github.com/lucas-ioliveira/star_flix)
-<!-- REPO-POST-LIST:END -->
-<hr>
+### Contato
 
-
-### CONTATE-ME:
-
-  <a href="https://www.linkedin.com/in/lucas-oliveira-8014a5232/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href = "mailto:lucasio2008@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  
-  
-
-<hr>
-
-### TECNOLOGIAS:
-  
-#### BACK-END
-
-<div display="inline">
-<img align="center" alt="Lucas-Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" />
-<img align="center" alt="Lucas-django"  height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"/>
-<img align="center" alt="Lucas-django-rest"  height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-original-wordmark.svg"/>
-<img align="center" alt="Lucas-fastapi"  height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"/>
-
-</div>
-
-#### BANCO DE DADOS
- <div display="inline">
- <img align="center" alt="Lucas-SQLITE" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"/>
- <img align="center" alt="Lucas-mysql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
- <img align="center" alt="Lucas-mongo" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"/>
- </div>
-
- #### FRONT-END
-  
-  <div display="inline">
-  <img align="center" alt="Lucas-HTML" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-  <img align="center" alt="Lucas-CSS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
-  <img align="center" alt="Lucas-BOOTSTRAP" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"/>
-  <img align="center" alt="Lucas-JAVASCRIPT" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>
-  </div>
-  
-<hr>
-
-### MINHAS ESTATISTICAS: <br>
-<section>  
-        <br>
-      <div align="center">
-        <a href="https://github.com/lucas-ioliveira">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucas-ioliveira&show_icons=true&theme=calm&include_all_commits=false&count_private=true"/>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-ioliveira&layout=compact&langs_count=7&theme=kacho_ga"/>
-      </div>  
-</section>
-  <hr>  
-  
-### VISITAS NO PERFIL E CONTRIBUIÇÕES GIT :detective: <br><br>
- <p align="center"> 
-   <img alingn="center" src="https://profile-counter.glitch.me/lucas-ioliveira/count.svg" />
- </p>   
-  
-          
-
+- **LinkedIn:** [linkedin.com/in/lucas-oliveira-8014a5232](https://www.linkedin.com/in/lucas-oliveira-8014a5232/)
+- **E-mail:** lucasio2008@gmail.com
+- **Localização:** São Paulo, SP
